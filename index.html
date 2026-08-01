@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Layar Pembuka Hitam -->
+    <div id="welcomeScreen">
+        <!-- Ganti 'pembuka.jpg' dengan file foto badut/lucu kamu -->
+        <img src="pembuka.jpg" alt="Foto Pembuka" class="welcome-img">
+        <h2>Buat kakakku yang paling cantik</h2>
+        <button id="startBtn">Klik ini yaww</button>
+    </div>
+
+    <!-- Halaman Utama Bunga-Bunga -->
+    <div class="container">
+
+        <!-- Bintang -->
+        <div id="stars"></div>
+
+        <!-- Love -->
+        <div id="hearts"></div>
+
+        <!-- Pesan yang melayang -->
+        <div id="floatingMessages"></div>
+
+        <!-- Judul -->
+        <div class="hero">
+            <h1>🎂 Happy Birthday 🎂</h1>
+            <p>To My Favourite and Wonderful Sister</p>
+            <button id="openBtn">💌 NEXT</button>
+        </div>
+
+        <!-- Area bunga -->
+        <div class="flower-area">
+            <!-- Bunga 1 -->
+            <div class="flower flower1">
+                <div class="stem"></div>
+                <div class="flower-head">
+                    <span class="petal p1"></span>
+                    <span class="petal p2"></span>
+                    <span class="petal p3"></span>
+                    <span class="petal p4"></span>
+                    <span class="center"></span>
+                </div>
+            </div>
+
+            <!-- Bunga 2 -->
+            <div class="flower flower2">
+                <div class="stem"></div>
+                <div class="flower-head">
+                    <span class="petal p1"></span>
+                    <span class="petal p2"></span>
+                    <span class="petal p3"></span>
+                    <span class="petal p4"></span>
+                    <span class="center"></span>
+                </div>
+            </div>
+
+            <!-- Bunga 3 -->
+            <div class="flower flower3">
+                <div class="stem"></div>
+                <div class="flower-head">
+                    <span class="petal p1"></span>
+                    <span class="petal p2"></span>
+                    <span class="petal p3"></span>
+                    <span class="petal p4"></span>
+                    <span class="center"></span>
+                </div>
+            </div>
+
+            <!-- Bunga 4 -->
+            <div class="flower flower3">
+                <div class="stem"></div>
+                <div class="flower-head">
+                    <span class="petal p1"></span>
+                    <span class="petal p2"></span>
+                    <span class="petal p3"></span>
+                    <span class="petal p4"></span>
+                    <span class="center"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rumput -->
+        <div class="grass">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+    </div>
+
+    <!-- Modal Pop-up Carousel (Slide Gambar & Pesan) -->
+    <div id="popupModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeBtn">&times;</span>
+            
+            <!-- Container Carousel / Slider -->
+            <div class="carousel-container">
+                <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+                
+                <div class="carousel-slide">
+                    <img id="carouselImg" src="thanks.jpg" alt="Foto Popup" class="popup-img">
+                </div>
+                
+                <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+            </div>
+
+            <!-- Pesan Teks yang berganti otomatis -->
+            <h2 id="carouselText">SEKIAN DARI ADIK ANDA YANG PALING KIYOWOO</h2>
+            
+            <!-- Indikator Titik -->
+            <div class="dots-container">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
